@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Eventos Especiales</title>
+  <link rel="stylesheet" href="StyleE.css" />
+  <link rel="icon" href="../icono.jpg">
+
+</head>
+<body>
+ <!--navbar :b-->
+    <nav class="navbar">
+  <div class="container">
+    <div class="nav-content">
+
+        <div class="logo-text">
+          <span class="logo-main">Medinas</span>
+          <span class="logo-sub">Meat & Grill</span>
+        </div>
+
+      <div class="nav-links">
+        <a href="../index/index.html"         class="nav-link">Inicio</a>
+        <a href="../productos/productos.html" class="nav-link">Menú</a>
+        <a href="../reservas/Reserva.html"    class="nav-link">Reservas</a>
+        <a href="../eventos/Eventos.html"     class="nav-link active">Eventos</a>
+        <a href="../contacto/contacto.html"   class="nav-link">Contacto</a>
+
+        <button id="cartButtonDesktop" class="cart-btn" onclick="scrollToCart()">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6h15l-1.5 9h-13z" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg>
+          <span id="cartCountDesktop" class="cart-badge hidden">0</span>
+        </button>
+      </div>
+
+      <div class="mobile-actions">
+        <button id="cartButtonMobile" class="cart-btn" onclick="scrollToCart()">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6h15l-1.5 9h-13z" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg>
+          <span id="cartCountMobile" class="cart-badge hidden">0</span>
+        </button>
+
+
+        <button id="mobileMenuToggle" class="mobile-toggle">
+          <svg id="iconMenu" class="menu-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+
+          <svg id="iconClose" class="menu-icon hidden" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6l12 12M6 18L18 6" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu hidden">
+        <a href="../index/index.html"         class="mobile-link">Inicio</a>
+        <a href="../productos/productos.html" class="mobile-link">Menú</a>
+        <a href="../reservas/Reserva.html"    class="mobile-link">Reservas</a>
+        <a href="../eventos/Eventos.html"     class="mobile-link">Eventos</a>
+        <a href="../contacto/contacto.html"   class="mobile-link">Contacto</a>
+    </div>
+  </div>
+</nav>
+<section class="page">
+  <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Eventos Especiales</h1>
+      <p>
+        Crea momentos memorables en Medinas Meat & Grill.
+        Organizamos todo tipo de eventos con la mejor gastronomía.
+      </p>
+    </header>
+
+    <!-- Hero Image -->
+    <div class="hero">
+      <img
+        src="imagen.jpeg"
+        alt="Event setup"
+      />
+    </div>
+
+    <!-- Event Types -->
+    <section class="section">
+      <h2>Tipos de Eventos</h2>
+      <div class="grid-4">
+        <div class="card">
+          <div class="icon">🎉</div>
+          <h3>Fiestas Privadas</h3>
+          <p>Celebra cumpleaños, aniversarios y eventos especiales.</p>
+        </div>
+        <div class="card">
+          <div class="icon">💼</div>
+          <h3>Eventos Corporativos</h3>
+          <p>Reuniones y cenas empresariales en un ambiente profesional.</p>
+        </div>
+        <div class="card">
+          <div class="icon">❤️</div>
+          <h3>Bodas y Celebraciones</h3>
+          <p>Haz de tu día especial una experiencia inolvidable.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🎂</div>
+          <h3>Cumpleaños</h3>
+          <p>Festeja con un ambiente único y platillos excepcionales.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="section">
+      <h2>Paquetes de Eventos</h2>
+      <p class="subtitle">
+        Ofrecemos diferentes paquetes adaptados a tus necesidades y presupuesto
+      </p>
+
+      <div class="grid-3">
+        <div class="package">
+          <h3>Paquete Básico</h3>
+          <span class="price">Desde $450 por persona</span>
+          <ul>
+            <li>Entrada de cortesía</li>
+            <li>Plato principal</li>
+            <li>Bebida incluida</li>
+            <li>Decoración básica</li>
+            <li>Música ambiental</li>
+          </ul>
+          <button onclick="scrollToForm()">Cotizar Evento</button>
+        </div>
+
+        <div class="package popular">
+          <span class="badge">Más Popular</span>
+          <h3>Paquete Premium</h3>
+          <span class="price">Desde $750 por persona</span>
+          <ul>
+            <li>Plato fuerte premium</li>
+            <li>Postre especial</li>
+            <li>Barra libre 3 horas</li>
+            <li>Decoración personalizada</li>
+            <li>DJ o música en vivo</li>
+          </ul>
+          <button class="primary" onclick="scrollToForm()">Cotizar Evento</button>
+        </div>
+
+        <div class="package">
+          <h3>Paquete VIP</h3>
+          <span class="price">Desde $1200 por persona</span>
+          <ul>
+            <li>Menú degustación</li>
+            <li>Barra libre premium</li>
+            <li>Área privada VIP</li>
+            <li>Fotografía profesional</li>
+            <li>Coordinador de eventos</li>
+          </ul>
+          <button onclick="scrollToForm()">Cotizar Evento</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="event-form" class="form-section">
+      <h2>Solicita una Cotización</h2>
+
+      <form id="quoteForm">
+        <div class="grid-2">
+          <input required placeholder="Nombre completo">
+          <input required placeholder="Teléfono">
+        </div>
+
+        <input required type="email" placeholder="Correo electrónico">
+
+        <div class="grid-2">
+          <select required>
+            <option value="">Tipo de evento</option>
+            <option>Fiesta Privada</option>
+            <option>Evento Corporativo</option>
+            <option>Boda</option>
+            <option>Cumpleaños</option>
+          </select>
+          <input required type="number" min="10" placeholder="Invitados">
+        </div>
+
+        <div class="grid-2">
+          <input required type="date">
+          <input required type="time">
+        </div>
+
+        <textarea rows="5" placeholder="Detalles del evento"></textarea>
+
+        <button type="submit" class="primary full">Enviar Solicitud</button>
+      </form>
+
+      <div id="success" class="success hidden">
+        <h3>🎉 ¡Solicitud Recibida!</h3>
+        <p>Nos pondremos en contacto contigo en las próximas 24 horas.</p>
+      </div>
+    </section>
+
+  </div>
+</section>
+<!--Footer :3-->
+    <footer class="footer">
+  <div class="container">
+    <div class="grid">
+      
+      <div class="brand">
+        <div class="brand-title">
+          <span class="title-main">Medinas</span>
+          <span class="title-sub">Meat & Grill</span>
+        </div>
+
+        <p class="description">
+          La mejor experiencia gastronómica con los cortes de carne más selectos y sabores auténticos.
+        </p>
+
+        <div class="social">
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M18 0h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V5a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M7 2C4.243 2 2 4.243 2 7v6c0 2.757 2.243 5 5 5h6c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm6 2a3 3 0 013 3v6a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h6zm-3 3a3 3 0 100 6 3 3 0 000-6zm4.5-.75a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+          </a>
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M20 3.538a8.19 8.19 0 01-2.357.646A4.118 4.118 0 0019.447 2a8.224 8.224 0 01-2.605.996A4.107 4.107 0 0013.847 2c-2.266 0-4.104 1.846-4.104 4.122 0 .323.036.637.106.938A11.65 11.65 0 013 3.1a4.127 4.127 0 00-.555 2.073c0 1.43.715 2.693 1.804 3.432a4.073 4.073 0 01-1.86-.516v.051c0 2.002 1.397 3.672 3.253 4.046-.34.095-.697.145-1.067.145-.261 0-.515-.025-.764-.074.516 1.63 2.016 2.818 3.794 2.852A8.26 8.26 0 012 17.54 11.616 11.616 0 008.29 19c7.547 0 11.674-6.316 11.674-11.796 0-.18-.003-.36-.011-.537A8.36 8.36 0 0020 3.538z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Contacto</h3>
+        <div class="section">
+          <div class="item">
+            <span class="icon">📍</span>
+            <span>Calle 16 de agosto</span>
+          </div>
+          <div class="item">
+            <span class="icon">📞</span>
+            <span>+1 809-522-6740</span>
+          </div>
+          <div class="item">
+            <span class="icon">📧</span>
+            <span>info@medinasmeatgrill.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Horarios</h3>
+        <div class="section">
+          <div class="item">
+            <span class="icon">⏰</span>
+            <div>
+              <p>Lunes a Jueves</p>
+              <p class="small">10:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+          <div>
+            <p>Viernes a Domingo</p>
+            <p class="small">10:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Enlaces Rápidos</h3>
+        <div class="links">
+          <p>Política de Privacidad</p>
+          <p>Términos y Condiciones</p>
+          <p>Preguntas Frecuentes</p>
+          <p>Trabaja con Nosotros</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Medinas Meat & Grill. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function scrollToForm() {
+    document.getElementById("event-form")
+      .scrollIntoView({ behavior: "smooth" });
+  }
+
+  document.getElementById("quoteForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    this.classList.add("hidden");
+    document.getElementById("success").classList.remove("hidden");
+  });
+</script>
+<script src="../index/navbar.js"></script>
+</body>
+</html>

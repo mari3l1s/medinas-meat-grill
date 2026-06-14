@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medinas Grill</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="../icono.jpg">
+</head>
+<body>
+ <!--navbar :b-->
+    <nav class="navbar">
+  <div class="container">
+    <div class="nav-content">
+
+        <div class="logo-text">
+          <span class="logo-main">Medinas</span>
+          <span class="logo-sub">Meat & Grill</span>
+        </div>
+
+      <div class="nav-links">
+        <a href="../index/index.html"         class="nav-link">Inicio</a>
+        <a href="../productos/productos.html" class="nav-link active">Menú</a>
+        <a href="../reservas/Reserva.html"    class="nav-link">Reservas</a>
+        <a href="../eventos/Eventos.html"                     class="nav-link">Eventos</a>
+        <a href="../contacto/contacto.html"   class="nav-link">Contacto</a>
+
+        <button id="cartButtonDesktop" class="cart-btn" onclick="scrollToCart()">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6h15l-1.5 9h-13z" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg>
+          <span id="cartCountDesktop" class="cart-badge hidden">0</span>
+        </button>
+      </div>
+
+      <div class="mobile-actions">
+        <button id="cartButtonMobile" class="cart-btn" onclick="scrollToCart()">
+          <svg class="cart-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6h15l-1.5 9h-13z" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg>
+          <span id="cartCountMobile" class="cart-badge hidden">0</span>
+        </button>
+
+
+        <button id="mobileMenuToggle" class="mobile-toggle">
+          <svg id="iconMenu" class="menu-icon" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+
+          <svg id="iconClose" class="menu-icon hidden" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M6 6l12 12M6 18L18 6" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu hidden">
+        <a href="../index/index.html"         class="mobile-link">Inicio</a>
+        <a href="../productos/productos.html" class="mobile-link">Menú</a>
+        <a href="../reservas/Reserva.html"                     class="mobile-link">Reservas</a>
+        <a href="../eventos/Eventos.html"                     class="mobile-link">Eventos</a>
+        <a href="../contacto/contacto.html"   class="mobile-link">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+
+  <section class="hero">
+    <img
+      class="hero-bg"
+      src="https://images.unsplash.com/photo-1613628068926-0a5562f4aa9e?auto=format&q=80&w=1080"
+      alt="Grill"
+    />
+
+    <div class="hero-content">
+      <h1>Bienvenidos a <span class="red">Medinas</span></h1>
+      <p class="gold subtitle">La experiencia definitiva en carnes a la parrilla</p>
+      <p class="light hero-text">
+        Descubre los mejores cortes premium preparados por expertos, con sabores auténticos que deleitarán tu paladar.
+      </p>
+
+      <div class="btn-group">
+        <a class="btn-red" href="../productos/productos.html">Ver Menú</a>
+        <a class="btn-outline" href="../reservas/Reserva.html">Hacer Reserva</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2 class="gold center">¿Por qué elegirnos?</h2>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="icon">👨‍🍳</div>
+        <h3>Chefs Expertos</h3>
+        <p>Nuestro equipo de chefs especializados en carnes premium</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">⏱️</div>
+        <h3>Servicio Rápido</h3>
+        <p>Entrega a domicilio en menos de 45 minutos</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🏆</div>
+        <h3>Calidad Premium</h3>
+        <p>Cortes selectos y ingredientes de primera calidad</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🔥</div>
+        <h3>Parrilla Auténtica</h3>
+        <p>Técnicas tradicionales de asado a la parrilla</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="specialties">
+
+    <h2 class="gold center">Nuestras Especialidades</h2>
+    <p class="light center maxw">
+      Explora nuestros platillos más populares, preparados con los mejores ingredientes y técnicas culinarias.
+    </p>
+
+    <div class="specialties-grid">
+
+      <div class="specialty-card">
+        <img src="https://images.unsplash.com/photo-1693422660544-014dd9f3ef73?auto=format&q=80&w=1080">
+        <div class="specialty-info">
+          <h3>Ribeye Premium</h3>
+          <p>Corte jugoso con marmoleo perfecto</p>
+        </div>
+      </div>
+
+      <div class="specialty-card">
+        <img src="https://images.unsplash.com/photo-1761314015257-aa60929aca82?auto=format&q=80&w=1080">
+        <div class="specialty-info">
+          <h3>Costillas BBQ</h3>
+          <p>Marinadas en nuestra salsa especial</p>
+        </div>
+      </div>
+
+      <div class="specialty-card">
+        <img src="https://i.pinimg.com/1200x/2a/e2/cc/2ae2cca2df5c972d3e3928de84e1bc0e.jpg">
+        <div class="specialty-info">
+          <h3>Burger Gourmet</h3>
+          <p>Con queso fundido y bacon crujiente</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="center mt">
+      <a class="btn-red" href="../productos/productos.html">Ver Menú Completo</a>
+    </div>
+  </section>
+
+
+  <section class="cta">
+    <h2 class="gold">¿Listo para una experiencia única?</h2>
+    <p class="light">
+      Reserva tu mesa hoy y disfruta de una velada inolvidable con los mejores sabores.
+    </p>
+
+    <div class="btn-group">
+      <a class="btn-gold" href="../reservas/Reserva.html">Reservar Mesa</a>
+      <a class="btn-outline" href="../contacto/contacto.html">Contáctanos</a>
+    </div>
+  </section>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="grid">
+      
+      <div class="brand">
+        <div class="brand-title">
+          <span class="title-main">Medinas</span>
+          <span class="title-sub">Meat & Grill</span>
+        </div>
+
+        <p class="description">
+          La mejor experiencia gastronómica con los cortes de carne más selectos y sabores auténticos.
+        </p>
+
+        <div class="social">
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M18 0h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V5a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M7 2C4.243 2 2 4.243 2 7v6c0 2.757 2.243 5 5 5h6c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm6 2a3 3 0 013 3v6a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h6zm-3 3a3 3 0 100 6 3 3 0 000-6zm4.5-.75a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+          </a>
+          <a href="#" class="social-link">
+
+            <svg width="20" height="20" fill="currentColor"><path d="M20 3.538a8.19 8.19 0 01-2.357.646A4.118 4.118 0 0019.447 2a8.224 8.224 0 01-2.605.996A4.107 4.107 0 0013.847 2c-2.266 0-4.104 1.846-4.104 4.122 0 .323.036.637.106.938A11.65 11.65 0 013 3.1a4.127 4.127 0 00-.555 2.073c0 1.43.715 2.693 1.804 3.432a4.073 4.073 0 01-1.86-.516v.051c0 2.002 1.397 3.672 3.253 4.046-.34.095-.697.145-1.067.145-.261 0-.515-.025-.764-.074.516 1.63 2.016 2.818 3.794 2.852A8.26 8.26 0 012 17.54 11.616 11.616 0 008.29 19c7.547 0 11.674-6.316 11.674-11.796 0-.18-.003-.36-.011-.537A8.36 8.36 0 0020 3.538z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Contacto</h3>
+        <div class="section">
+          <div class="item">
+            <span class="icon">📍</span>
+            <span>Calle 16 de agosto</span>
+          </div>
+          <div class="item">
+            <span class="icon">📞</span>
+            <span>+1 809-522-6740</span>
+          </div>
+          <div class="item">
+            <span class="icon">📧</span>
+            <span>info@medinasmeatgrill.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Horarios</h3>
+        <div class="section">
+          <div class="item">
+            <span class="icon">⏰</span>
+            <div>
+              <p>Lunes a Jueves</p>
+              <p class="small">10:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+          <div>
+            <p>Viernes a Domingo</p>
+            <p class="small">10:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="section-title">Enlaces Rápidos</h3>
+        <div class="links">
+          <p>Política de Privacidad</p>
+          <p>Términos y Condiciones</p>
+          <p>Preguntas Frecuentes</p>
+          <p>Trabaja con Nosotros</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Medinas Meat & Grill. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+<script src="navbar.js"></script>
+</body>
+</html>
